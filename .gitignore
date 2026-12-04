@@ -39,3 +39,6 @@ replay_*.log
 *.hprof
 *.jfr
 logs/
+
+# Claude Code personal notes
+CLAUDE.local.md
